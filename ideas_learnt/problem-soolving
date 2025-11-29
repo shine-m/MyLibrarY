@@ -1,0 +1,6 @@
+To begin with, it is worth mentioning that if you need to count the number of certain integers in the interval [l,r]
+, it is almost always more convenient to do it this way: count the number of such integers in [0,r+1)
+ (or in [1,r+1)
+), and then subtract the count in [0,l)
+ (or in [1,l)
+). Counting the number of integers on a prefix is usually significantly easier than in an interval.
