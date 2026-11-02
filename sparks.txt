@@ -1,0 +1,14 @@
+###
+to know if a  numbers binary representaion comprises only 1's
+
+num & (num+1) == 0   
+
+for a num =2^n -1
+
+
+###
+2^n == 1<<n
+
+###
+
+

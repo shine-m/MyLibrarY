@@ -5,8 +5,9 @@ long long power(long long base, long long exp)
     {
         if (exp & 1)
             result *= base; // multiply when the lowest bit is 1
-        base *= base;
-        exp >>= 1; // divide exponent by 2
+        exp >>= 1;          // divide exponent by 2
+        if (exp)            // this line prevents invalid overflow
+            base *= base;
     }
     return result;
 }
